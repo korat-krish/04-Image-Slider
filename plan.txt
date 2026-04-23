@@ -1,0 +1,19 @@
+Project Name : Image Slider 
+
+Goal : user can show image in horizontal slide 
+
+feature : user can change image through left and right button 
+
+flow : 
+    -user click on right button
+    -slide change ti right side 
+    -user click on the left side slider change on left side 
+
+UI : 
+
+    -one header  with ham burgar 
+    -banner section have slider with 2 or more image 
+
+Logic : 
+
+    onclick button event 
